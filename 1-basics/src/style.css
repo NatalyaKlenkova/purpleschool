@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap");
+
+:root {
+  --font-family: "Onest", sans-serif;
+  --main-bg: white;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --c: 1200px;
+  --p: 40px;
+}
+
+html {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: inherit;
+  box-sizing: inherit;
+}
+
+body {
+  background: var(--main-bg);
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  :root {
+    --p: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --p: 16px;
+  }
+}
