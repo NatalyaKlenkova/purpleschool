@@ -1,0 +1,55 @@
+:root {
+  --font: 'Roboto', sans-serif;
+
+  --color-bg: #F0F4F8;
+  --color-accent: #008BFE;
+  --color-accent-light: #CCE8FF;
+  --color-accent-dark: #006FCB;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-text-secondary: #222;
+
+  --c: 1300px;
+  --p: 40px;
+
+  --transition: all .3s ease-in-out;
+}
+
+html {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: inherit;
+  box-sizing: inherit;
+}
+
+body {
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+  min-height: 100vh;
+  background: var(--color-bg);
+  font-family: var(--font);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  margin: 0;
+}
+
+section {
+  width: 100%;
+}
+
+.container {
+  width: auto;
+  max-width: calc(var(--c) + var(--p) * 2);
+  padding: 0 var(--p);
+  margin: 0 auto;
+}
